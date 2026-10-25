@@ -1,0 +1,37 @@
+/* Loveliest Village Labs: ink on paper, like the tree in the logo. */
+:root {
+  --paper: #f6f5f1;
+  --card: #ffffff;
+  --ink: #17171a;
+  --soft: #5b5a62;
+  --rule: #dcdad3;
+  --link: #2b4fb3;
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #111113; --card: #1a1a1e; --ink: #ecebe6; --soft: #a3a1aa; --rule: #2e2d33; --link: #9db4ff; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+header.lab { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+header.lab a { color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 1.4rem; font-weight: 600; }
+h1 { font-family: var(--display); font-weight: 600; font-size: 2.6rem; line-height: 1.1; margin: 0 0 8px; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 1.6rem; line-height: 1.2; margin: 32px 0 6px; }
+p, li { max-width: 64ch; }
+a { color: var(--link); }
+.soft { color: var(--soft); }
+.hero { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); display: block; margin: 8px 0 24px; }
+.app { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 16px; }
+.app img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.app h3 { margin: 0; font-family: var(--display); font-size: 1.5rem; }
+.app p { margin: 2px 0 6px; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.mail { font-weight: 700; user-select: all; }
+dl { margin: 0; }
+dt { font-weight: 700; margin-top: 18px; }
+dd { margin: 4px 0 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--soft); font-size: 0.9rem; }
