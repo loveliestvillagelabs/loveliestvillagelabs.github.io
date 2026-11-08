@@ -26,6 +26,7 @@ a { color: var(--link); }
 .soft { color: var(--soft); }
 .hero { width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--rule); display: block; margin: 8px 0 24px; }
 .app { display: flex; gap: 16px; align-items: center; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 16px; }
+.app + .app { margin-top: 12px; }
 .app img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
 .app h3 { margin: 0; font-family: var(--display); font-size: 1.5rem; }
 .app p { margin: 2px 0 6px; }
