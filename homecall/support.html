@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>HomeCall support · Loveliest Village Labs</title>
+  <meta name="description" content="Connect your radio, check the sound for free, match commentary to your TV and get help with HomeCall on iPhone or iPad.">
+  <style>
+    :root {color-scheme: dark; --paper:#f6eedb; --soft:#bdcddd; --amber:#ffb54a; --green:#5fe5b5}
+    * {box-sizing:border-box}
+    body {margin:0; background:#07162d; color:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere}
+    header,main,footer {width:min(100% - 2.5rem,42rem); margin:auto}
+    header,footer {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem 1rem; padding:1rem 0; color:var(--soft)}
+    header {border-bottom:1px solid #385370}
+    footer {border-top:1px solid #385370; margin-top:2.5rem; padding-bottom:2rem; font-size:.95rem}
+    .wordmark {display:flex; gap:.65rem; align-items:center; font-size:1.35rem; font-weight:800; letter-spacing:-.04em; color:var(--paper)}
+    .mark {display:inline-block; width:2.7rem; height:1.55rem; border:2px solid currentColor; border-radius:.2rem;
+      background:radial-gradient(circle,var(--green) 0 .13rem,transparent .14rem) center/100% 100% no-repeat,
+        repeating-linear-gradient(var(--amber) 0 .18rem,transparent .18rem .36rem) left .18rem center/.84rem .9rem no-repeat,
+        repeating-linear-gradient(var(--amber) 0 .18rem,transparent .18rem .36rem) right .18rem center/.84rem .9rem no-repeat}
+    h1,h2 {line-height:1.15; letter-spacing:-.03em; text-wrap:balance}
+    h1 {font-size:clamp(2.1rem,7.4vw,3.5rem); margin:1.8rem 0 .65rem}
+    h2 {margin:2.25rem 0 .7rem; font-size:1.45rem; color:var(--amber)}
+    p,ol,ul {margin:.65rem 0} ol,ul {padding-left:1.45rem}
+    li+li {margin-top:.65rem} li::marker {font-weight:bold; color:var(--amber)}
+    a {color:var(--green); text-decoration-thickness:.09em; text-underline-offset:.2em}
+    a:focus-visible {outline:.19rem solid var(--amber); outline-offset:.22rem}
+    a:hover {color:var(--paper)} header a,footer a,nav a {display:inline-flex; align-items:center; min-height:44px}
+    nav {display:flex; gap:0 1.25rem; flex-wrap:wrap; margin-block:1rem}
+    .lead {font-size:1.14rem; color:var(--soft)}
+    .note {background:#102b48; border-left:.22rem solid var(--green); padding:.85rem 1rem; margin:1.25rem 0}
+    .date {color:var(--soft); font-size:.95rem}
+    @media print {body {background:white; color:black} body * {color:black!important} .note {background:none; border-color:black} header a,footer a,nav {display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="wordmark"><span class="mark" aria-hidden="true"></span>HomeCall</span>
+    <a href="privacy.html">Privacy policy</a>
+  </header>
+  <main id="main">
+    <h1>HomeCall support</h1>
+    <p class="lead">Hear your team’s announcers in sync with the game on TV.</p>
+    <nav aria-label="Help topics">
+      <a href="#radio">Radio setup</a><a href="#sound">No sound</a><a href="#sync">Sync</a>
+      <a href="#streams">Streams</a><a href="#access">Purchases</a><a href="#contact">Contact</a>
+    </nav>
+    <h2 id="radio">Check your radio before you start a trial</h2>
+    <p>Use a USB-C iPhone or iPad and a compatible interface with <strong>line input</strong>. A dongle that only plays sound through headphones cannot receive the radio signal.</p>
+    <ol>
+      <li>Tune the radio to a station you can hear clearly. Turn the volume down before plugging in a cable.</li>
+      <li>Connect the radio’s headphone or line output to the adapter’s line input. Plug the adapter into your unlocked device. Some interfaces need their own power.</li>
+      <li>Open <strong>Radio</strong> and tap <strong>Test My Setup</strong>. Choose the USB input and where you want to hear the radio. Start with the speaker volume low.</li>
+      <li>Tap <strong>Start 15-second test</strong>. Allow microphone access if asked. iOS uses that permission for the USB input.</li>
+      <li>Listen for the station through the selected speaker or headphones. Tap <strong>Yes, I heard it</strong> only if you heard it there. Otherwise tap <strong>I didn’t hear it</strong>.</li>
+    </ol>
+    <p class="note">The sound check is free. It stops automatically and won’t start your 14-day trial. The signal indicator shows whether audio is coming in. Only you can confirm you heard it through the right speaker.</p>
+    <h2 id="sound">If you don’t hear the radio</h2>
+    <ul>
+      <li><strong>No USB input listed?</strong> Reconnect the adapter with your device unlocked. Tap <strong>Check connected inputs</strong> and select it again. Check that HomeCall has microphone access in Settings.</li>
+      <li><strong>Radio signal missing?</strong> Check the cable and line input. Slowly turn up the radio. If your interface has two inputs, choose the one you connected on the Radio screen.</li>
+      <li><strong>Signal detected but no sound?</strong> Look under <strong>Output</strong>. If the adapter appears there, sound may be going to its headphone jack. Choose your speaker or headphones if listed. Check mute and volume. Try the device speaker with Bluetooth disconnected to narrow down the problem.</li>
+      <li><strong>Output changed?</strong> Check the new destination before tapping <strong>Resume Audio</strong>. Sync again. You can also tap <strong>Stop Audio</strong> while paused.</li>
+      <li><strong>Hearing two calls?</strong> Mute the TV and turn off direct monitoring on the interface.</li>
+    </ul>
+    <h2 id="sync">Match the call to the picture</h2>
+    <ol>
+      <li>Tap <strong>Start Audio</strong>. When you hear a distinct play through HomeCall, tap the first event button. The audio briefly goes quiet.</li>
+      <li>Tap <strong>Mark TV event</strong> when you see the same play on TV.</li>
+      <li>If the call still comes early, add delay. If it comes late, reduce delay. Try one second at a time, then fine-tune by a tenth of a second.</li>
+    </ol>
+    <p>You can enter up to 300 seconds of delay. A long delay needs time to fill. <strong>Go Live</strong> removes the added delay and keeps your history. <strong>Resync</strong> prepares a fresh attempt. <strong>Stop Audio</strong> clears the history.</p>
+    <h2 id="streams">Try an internet stream</h2>
+    <p>Choose <strong>Stream</strong> and search for a US station by name or call sign. Radio Browser lists feeds reported as working. A station can carry different programming online, especially during games.</p>
+    <p>You can also paste a public HTTPS MP3 or AAC feed the station permits you to use. Simple M3U and PLS playlists may work. Website players, HLS and protected feeds aren’t supported.</p>
+    <p>Streaming is experimental. If the audio is already behind the picture, pause the TV briefly if you can. Once the audio is ahead, resume the TV and sync. If a station disconnects, HomeCall can play remaining audio and try the same station up to three times. Check sync when playback resumes. Tap <strong>Go Live</strong> if you would rather remove the previous delay. To cancel a retry, tap <strong>Cancel</strong>.</p>
+    <h2 id="access">Trial, purchase and offline listening</h2>
+    <p>Start the 14-day trial when you’re ready. It won’t renew or charge you automatically. Each new trial session needs a brief internet check. If it fails, reconnect and try <strong>Start Audio</strong> again.</p>
+    <p>Trial expiry won’t stop audio already playing. After an unexpected interruption, you have 30 minutes to reconnect to the same source while HomeCall stays open. Stopping audio, switching sources or closing the app ends that session.</p>
+    <p>Full Unlock is a one-time purchase at the price shown in the app. Once Apple verifies ownership on your device, you can use a connected radio offline. Internet streams always need internet access.</p>
+    <p>Already purchased? Connect to the internet, use the same Apple Account and open <strong>Trial &amp; full unlock</strong>. Tap <strong>Restore Purchases</strong>. Restoring a trial keeps its original start date.</p>
+    <h2 id="contact">Contact Loveliest Village Labs</h2>
+    <p>Email <a href="mailto:loveliestvillagelabs@gmail.com">loveliestvillagelabs@gmail.com</a> for help. If you use TestFlight, you can also select <strong>HomeCall</strong> and tap <strong>Send Beta Feedback</strong>. Include your device model, software version, adapter, selected output and what happened. For connection problems, check <strong>Audio details</strong> for the last radio check.</p>
+    <p>Screenshots are optional. Crop out personal details and private stream links before sending.</p>
+  </main>
+  <footer><a href="../">Loveliest Village Labs</a><a href="#main">Back to top</a></footer>
+</body>
+</html>

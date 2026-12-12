@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Privacy policy · HomeCall</title>
+  <meta name="description" content="Learn how HomeCall handles audio, saved stations, purchases, trial checks, station searches and beta feedback.">
+  <style>
+    :root {color-scheme: dark; --paper:#f6eedb; --soft:#bdcddd; --amber:#ffb54a; --green:#5fe5b5}
+    * {box-sizing:border-box}
+    body {margin:0; background:#07162d; color:var(--paper); font:1.0625rem/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere}
+    header,main,footer {width:min(100% - 2.5rem,42rem); margin:auto}
+    header,footer {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.4rem 1rem; padding:1rem 0; color:var(--soft)}
+    header {border-bottom:1px solid #385370}
+    footer {border-top:1px solid #385370; margin-top:2.5rem; padding-bottom:2rem; font-size:.95rem}
+    .wordmark {display:flex; gap:.65rem; align-items:center; font-size:1.35rem; font-weight:800; letter-spacing:-.04em; color:var(--paper)}
+    .mark {display:inline-block; width:2.7rem; height:1.55rem; border:2px solid currentColor; border-radius:.2rem;
+      background:radial-gradient(circle,var(--green) 0 .13rem,transparent .14rem) center/100% 100% no-repeat,
+        repeating-linear-gradient(var(--amber) 0 .18rem,transparent .18rem .36rem) left .18rem center/.84rem .9rem no-repeat,
+        repeating-linear-gradient(var(--amber) 0 .18rem,transparent .18rem .36rem) right .18rem center/.84rem .9rem no-repeat}
+    h1,h2 {line-height:1.15; letter-spacing:-.03em; text-wrap:balance}
+    h1 {font-size:clamp(2.1rem,7.4vw,3.5rem); margin:1.8rem 0 .65rem}
+    h2 {margin:2.25rem 0 .7rem; font-size:1.45rem; color:var(--amber)}
+    p,ol,ul {margin:.65rem 0} ol,ul {padding-left:1.45rem}
+    li+li {margin-top:.65rem} li::marker {font-weight:bold; color:var(--amber)}
+    a {color:var(--green); text-decoration-thickness:.09em; text-underline-offset:.2em}
+    a:focus-visible {outline:.19rem solid var(--amber); outline-offset:.22rem}
+    a:hover {color:var(--paper)} header a,footer a,nav a {display:inline-flex; align-items:center; min-height:44px}
+    nav {display:flex; gap:0 1.25rem; flex-wrap:wrap; margin-block:1rem}
+    .lead {font-size:1.14rem; color:var(--soft)}
+    .note {background:#102b48; border-left:.22rem solid var(--green); padding:.85rem 1rem; margin:1.25rem 0}
+    .date {color:var(--soft); font-size:.95rem}
+    @media print {body {background:white; color:black} body * {color:black!important} .note {background:none; border-color:black} header a,footer a,nav {display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <span class="wordmark"><span class="mark" aria-hidden="true"></span>HomeCall</span>
+    <a href="support.html">HomeCall support</a>
+  </header>
+  <main id="main">
+    <h1>Privacy policy</h1>
+    <p class="date">Updated <time datetime="2026-12-12">December 12, 2026</time></p>
+    <p class="lead">HomeCall delays audio on your iPhone or iPad. We don’t save recordings or upload your audio.</p>
+    <h2>Your audio and microphone permission</h2>
+    <p>HomeCall needs microphone permission to receive audio from your USB interface. It keeps a short rolling history in memory so you can match the sound to your TV. <strong>Stop Audio</strong> clears that history. The free <strong>Test My Setup</strong> sound check discards its audio when the test ends.</p>
+    <p>To revoke access, open HomeCall’s settings on your device and turn off <strong>Microphone</strong>. Radio input will no longer work. Streaming does not require this permission.</p>
+    <h2>Saved stations</h2>
+    <p>HomeCall saves favorite station names and links on your device until you remove them. To delete one, open <strong>Stream</strong>, tap <strong>Favorites</strong>, choose <strong>Edit</strong> for the station and tap <strong>Delete</strong>. Avoid saving links containing private access codes.</p>
+    <h2>Trials and purchases</h2>
+    <p>Apple handles purchases and restores. HomeCall uses Apple’s verified purchase records to check access and the original trial start date. Removing a favorite or deleting HomeCall does not erase Apple’s purchase records.</p>
+    <p>To verify the time when starting a new trial session, HomeCall contacts TimeAPI (timeapi.io). If the first check fails, HomeCall can check with Apple instead. These requests include a new random value to avoid receiving an old response. They send no audio, station names, purchase details or account identifiers. Test My Setup and Full Unlock skip this time check.</p>
+    <h2>Station searches, streams and websites</h2>
+    <p>Searching for a station sends your search terms to Radio Browser. Starting an internet stream contacts the provider of the playlist or audio feed. Opening a station website or FMSTREAM sends a request to that site.</p>
+    <p>Network services can see your IP address and details of the requests they receive. Their own privacy and retention policies apply. You can use a connected radio without searching for stations or opening online feeds.</p>
+    <h2>Tracking and control</h2>
+    <p>HomeCall has no separate HomeCall account, advertising trackers or third-party analytics tools. We don’t operate a server that stores your audio or favorites. Apple and the services you choose to use manage their own records.</p>
+    <h2>Support and privacy questions</h2>
+    <p>Email Loveliest Village Labs at <a href="mailto:loveliestvillagelabs@gmail.com">loveliestvillagelabs@gmail.com</a> with privacy questions or to request deletion of a support message. We use the information you send to reply and troubleshoot. Correspondence can remain in our email history. If you use TestFlight, you can also select <strong>HomeCall</strong> and tap <strong>Send Beta Feedback</strong>. Apple also receives feedback submitted through TestFlight. Apple controls its own retention of those reports. Include only details you want to share. You can leave out screenshots.</p>
+    <p>GitHub Pages hosts these pages and receives web requests when you visit them. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. The pages have no analytics or advertising scripts.</p>
+    <p><a href="support.html#contact">Get help with HomeCall</a></p>
+  </main>
+  <footer><a href="../">Loveliest Village Labs</a><a href="#main">Back to top</a></footer>
+</body>
+</html>
